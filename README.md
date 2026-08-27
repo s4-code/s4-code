@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Sufyan 👋
 
-<!--
-**s4-code/s4-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Python Developer | Cybersecurity Learner | Full-Stack Web Developer**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🐍 Python Developer
+* 🌐 Learning Full-Stack Web Development
+* 🔐 Learning Cybersecurity & Bug Bounty
+* 🐧 Strong Linux skills
+* 📦 Git & GitHub
+
+## Skills
+
+**Languages**
+
+* Python
+* HTML
+* CSS
+* JavaScript
+
+**Cybersecurity**
+
+* Networking
+* Web Security
+* Bug Bounty
+
+**Tools**
+
+* Git
+* GitHub
+* Linux
+* Kali Linux
+* Nmap
+* Wireshark
+* VS Code
+* Requests
+* Playwright
+
+## Projects
+
+* Python Projects
+* Cybersecurity Tools
+* Web Development Projects
+* Automation Tools
